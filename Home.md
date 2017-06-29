@@ -1,4 +1,6 @@
 Project Description
+***
+
 The Diplomacy score and tournament manager will be a software to handle diplomacy tournaments around the world.
 Although thought for the Face to face events it can also be used for the online ones.
 It will be the direct heir of Manus Hand's "Diplomacy tournament manager" AFAIK "DTM".
@@ -41,3 +43,7 @@ The source code can be compiled and is working.
 I need help, Ux Designers and C#.Net developers, at least 4 year’s experience implementing desktop application with access to Database and rules based engines
 
 
+
+***
+
+***
