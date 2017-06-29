@@ -4,12 +4,10 @@ Project Description
 The Diplomacy score and tournament manager will be a software to handle diplomacy tournaments around the world.
 Although thought for the Face to face events it can also be used for the online ones.
 It will be the direct heir of Manus Hand's "Diplomacy tournament manager" AFAIK "DTM".
-On the 22th of August 2015, the original programmer (Manus Hand) of the DTM has joined the project, I think that the project will move faster from now on.
+
 We need people to develop the software: programmers, UI expert, software architects and so on. if you want to totally rewrite the project using some fancy technologies or adding some kind of ORM to a project that need a CRUD approach, I'm sorry to say that is not the right project.
 We are sure about using an Agile methodology, give value to the customer and deliver fast is the key.
-We are using an Agile tool https://taiga.io/   ; you need to join it, is free, to help us coordinate the effort.
-About joining the project:
-Join taiga.io (is free) and send me the email that you have used to join taiga.io https://taiga.io/  
+
 Send a request with the feature that you would like to implement,  how you think that you must do it ? If you write only "I want to join" or similar your request will be denied, thank you for understanding. 
 
 What is Diplomacy:
